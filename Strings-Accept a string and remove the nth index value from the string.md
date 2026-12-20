@@ -15,8 +15,12 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+
+<img width="332" height="221" alt="Screenshot 2026-12-20 134635" src="https://github.com/user-attachments/assets/390fad40-9374-4203-a86f-aa3a4b5a7b99" />
 
 ## Output
 
+<img width="627" height="193" alt="Screenshot 2026-12-20 134646" src="https://github.com/user-attachments/assets/451ddadf-4067-4e5e-b35c-ff96b545aa65" />
+
 ## Result
+Thus, the Python program to remove the character at the nth index from a string has been written and executed successfully.
